@@ -1,5 +1,6 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector'; // 1. Import du détecteur
 
 const resources = {
   fr: {
@@ -10,15 +11,17 @@ const resources = {
       nav_projects: "Projets",
       nav_skills: "Compétences",
       nav_path: "Parcours",
+      nav_certifications: "Certifications",
       contact: "Contact",
       vision_title: "VISION PROFESSIONNELLE",
-      vision_text: "Étudiant en BTS Génie Logiciel passionné par l'alliance du code et du design visuel. Mon expertise s'étend du développement logiciel à l'intégration de la réalité augmentée. Fort de mes compétences en administration système et en conception 3D, j'accompagne les entreprises dans leur transformation digitale.",
+      vision_text: "Étudiant en LICENCE(niveau 3) Génie Logiciel passionné par l'alliance du code et du design visuel. Mon expertise s'étend du développement logiciel à l'intégration de la réalité augmentée. Fort de mes compétences en administration système et en conception 3D, j'accompagne les entreprises dans leur transformation digitale.",
       icsc_title: "Finaliste ICSC 2025",
-      icsc:"competition international de codage",
+      icsc: "compétition internationale de codage",
       icsc_desc: "Expertise en algorithmique validée à l'international.",
-      javaScript:"certificat javaScript",
+      javaScript: "certificat javaScript",
       project_vinterror_desc: "Promotion des vins locaux camerounais via la RA. Projet innovant alliant marketing et tech.",
       project_algolean_desc: "Application éditrice de pseudo-code pour faciliter l'apprentissage de l'algorithmique.",
+      edu_iucL: "License en genie logiciel",
       edu_iuc: "BTS en Génie logiciel",
       edu_epfa: "Secrétariat bureautique et infographie",
       profile_role: "Designer Graphique & Étudiant IT",
@@ -31,9 +34,8 @@ const resources = {
       label_email: "Email",
       label_message: "Message",
       placeholder_msg: "Décrivez votre idée...",
-      btn_send: "Envoyer le Message",
+      send_btn: "Envoyer le Message",
       
-      // Nouvelles clés ajoutées
       status_in_progress: "En cours",
       status_completed: "Terminé",
       qr_scan_preview: "⚡ Scanner l'aperçu",
@@ -46,7 +48,14 @@ const resources = {
       connect_title: "⚡ Connectons-nous",
       connect_desc: "Disponible pour vos opportunités en développement logiciel et design d'interface.",
       placeholder_name: "Votre nom...",
-      placeholder_email: "Votre adresse email..."
+      placeholder_email: "Votre adresse email...",
+
+      certifications_title: "Certifications & Accréditations",
+      certifications_subtitle: "Validation officielle de mes compétences techniques et théoriques",
+      certif_official: "Certification Officielle",
+      certif_view: "🔍 Visualiser le certificat",
+      certif_see_more: "Voir →",
+      certif_fullscreen: "Ouvrir en Plein Écran"
     }
   },
   en: {
@@ -57,15 +66,17 @@ const resources = {
       nav_projects: "Projects",
       nav_skills: "Skills",
       nav_path: "Experience",
+      nav_certifications: "Certifications",
       contact: "Contact",
       vision_title: "PROFESSIONAL VISION",
       vision_text: "Software Engineering student passionate about combining code and visual design. My expertise ranges from software development to augmented reality integration. With skills in system administration and 3D design, I support companies in their digital transformation.",
       icsc_title: "ICSC 2025 Finalist",
-      icsc:"international computer science competition",
+      icsc: "international computer science competition",
       icsc_desc: "International level expertise in algorithms.",
-      javaScript:"javaScript certification",
+      javaScript: "javaScript certification",
       project_vinterror_desc: "Promotion of local Cameroonian wines through AR. Innovative project blending marketing and tech.",
       project_algolean_desc: "Pseudo-code editor application to facilitate learning algorithms.",
+      edu_iucL: "License in Software Engineering",
       edu_iuc: "BTS in Software Engineering",
       edu_epfa: "Office Secretariat and Computer Graphics",
       profile_role: "Graphic Designer & IT Student",
@@ -78,9 +89,8 @@ const resources = {
       label_email: "Email",
       label_message: "Message",
       placeholder_msg: "Describe your idea...",
-      btn_send: "Send Message",
+     send_btn: "Send Message",
       
-      // Nouvelles clés ajoutées
       status_in_progress: "In progress",
       status_completed: "Completed",
       qr_scan_preview: "⚡ Scan preview",
@@ -93,7 +103,14 @@ const resources = {
       connect_title: "⚡ Let's Connect",
       connect_desc: "Available for your opportunities in software development and interface design.",
       placeholder_name: "Your name...",
-      placeholder_email: "Your email address..."
+      placeholder_email: "Your email address...",
+
+      certifications_title: "Certifications & Credentials",
+      certifications_subtitle: "Official validation of my technical and theoretical skills",
+      certif_official: "Official Certification",
+      certif_view: "🔍 View Certificate",
+      certif_see_more: "View →",
+      certif_fullscreen: "Open Fullscreen"
     }
   },
   de: {
@@ -104,15 +121,17 @@ const resources = {
       nav_projects: "Projekte",
       nav_skills: "Fähigkeiten",
       nav_path: "Werdegang",
+      nav_certifications: "Zertifikate",
       contact: "Kontakt",
       vision_title: "PROFESSIONELLE VISION",
       vision_text: "Student der Softwaretechnik mit einer Leidenschaft für die Kombination von Code und visuellem Design. Meine Expertise reicht von der Softwareentwicklung bis zur Integration von Augmented Reality. Mit Kenntnissen in Systemadministration und 3D-Design unterstütze ich Unternehmen bei ihrer digitalen Transformation.",
       icsc_title: "ICSC 2025 Finalist",
       icsc_desc: "International anerkannte Expertise in Algorithmik.",
-       icsc:"international computer science competition(icsc)",
-       javaScript:"javaScript-Zertifikat",
+      icsc: "international computer science competition(icsc)",
+      javaScript: "javaScript-Zertifikat",
       project_vinterror_desc: "Förderung lokaler kamerunischer Weine durch AR. Innovatives Projekt, das Marketing und Tech verbindet.",
       project_algolean_desc: "Pseudo-Code-Editor-Anwendung zur Erleichterung des Erlernens von Algorithmen.",
+      edu_iucL: "Lizenz in Softwareentwicklung",
       edu_iuc: "BTS in Softwareentwicklung",
       edu_epfa: "Bürosekretariat und Computergrafik",
       profile_role: "Grafikdesigner & IT-Student",
@@ -125,10 +144,9 @@ const resources = {
       label_email: "E-Mail",
       label_message: "Nachricht",
       placeholder_msg: "Beschreiben Sie Ihre Idee...",
-      btn_send: "Nachricht senden",
+      send_btn: "Nachricht senden",
       
-      // Nouvelles clés ajoutées
-      status_in_progress: "In Arbeit",
+      status_in_progress: "In Bearbeitung",
       status_completed: "Abgeschlossen",
       qr_scan_preview: "⚡ Vorschau scannen",
       qr_scan_desc: "Scannen, um das Projekt direkt auf Ihrem Smartphone zu testen.",
@@ -140,16 +158,29 @@ const resources = {
       connect_title: "⚡ Vernetzen wir uns",
       connect_desc: "Verfügbar für Ihre Aufgaben in der Softwareentwicklung und im Interface-Design.",
       placeholder_name: "Ihr Name...",
-      placeholder_email: "Ihre E-Mail-Adresse..."
+      placeholder_email: "Ihre E-Mail-Adresse...",
+
+      certifications_title: "Zertifizierungen & Nachweise",
+      certifications_subtitle: "Offizielle Bestätigung meiner technischen und theoretischen Fähigkeiten",
+      certif_official: "Offizielle Zertifizierung",
+      certif_view: "🔍 Zertifikat anzeigen",
+      certif_see_more: "Ansehen →",
+      certif_fullscreen: "Vollbild öffnen"
     }
   }
 };
 
-i18n.use(initReactI18next).init({
-  resources,
-  lng: "fr",
-  fallbackLng: "fr",
-  interpolation: { escapeValue: false }
-});
+i18n
+  .use(LanguageDetector) // 2. Activer le détecteur de langue du navigateur
+  .use(initReactI18next)
+  .init({
+    resources,
+    fallbackLng: "fr", // Langue par défaut si la langue du navigateur n'est pas gérée (ex: espagnol)
+    detection: {
+      order: ['navigator', 'htmlTag', 'cookie', 'localStorage'],
+      caches: ['localStorage'] // Mémorise le choix du visiteur s'il clique sur un bouton de langue
+    },
+    interpolation: { escapeValue: false }
+  });
 
 export default i18n;
